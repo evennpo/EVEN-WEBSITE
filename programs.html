@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programs — EVEN NPO</title>
+<meta name="description" content="EVEN's five care package programs: education, nutrition, healthcare, hygiene and clothing support for deprived communities across Ghana.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="index.html" class="brand">
+      <span class="logo-badge nav-badge"><img src="assets/mark.png" alt="EVEN icon"></span>
+      <span>EVEN</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html" class="current">Programs</a></li>
+      <li><a href="impact.html">Impact</a></li>
+      <li><a href="get-involved.html">Get involved</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a href="get-involved.html" class="nav-cta">Donate</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Programs</span></div>
+    <span class="eyebrow mono">Our programs</span>
+    <h1>One care package, <em>five</em> kinds of care.</h1>
+    <p class="lede">Every box we deliver draws from five program areas — the same five hands that circle our mark. Explore the wheel below, or scroll to read about each one.</p>
+  </div>
+</section>
+
+<section class="programs">
+  <div class="wrap">
+    <div class="wheel-layout">
+      <div class="wheel-stage reveal">
+        <svg class="wheel-svg" id="wheelSvg" viewBox="0 0 300 300" role="group" aria-label="Program selector wheel"></svg>
+        <div class="wheel-hub">
+          <span class="mono">EVEN</span>
+          <b id="hubLabel">Education</b>
+        </div>
+      </div>
+      <div class="program-detail reveal" id="programDetail"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono" style="color:var(--purple)">In detail</span>
+      <h2>What's actually inside a package.</h2>
+      <p>Nothing is one-size-fits-all — but here's what each program typically covers.</p>
+    </div>
+    <div class="program-cards reveal">
+      <div class="program-card" style="border-top-color:var(--blue)">
+        <div class="icon-chip" style="background:var(--blue)">Ed</div>
+        <h3>Education</h3>
+        <p>School uniforms, books, stationery and exam fees so a child's schooling doesn't stop when a household's income does.</p>
+      </div>
+      <div class="program-card" style="border-top-color:var(--orange)">
+        <div class="icon-chip" style="background:var(--orange)">Nu</div>
+        <h3>Nutrition</h3>
+        <p>Staple foods chosen with each family — rice, oil, protein sources — to cover the gap between paydays.</p>
+      </div>
+      <div class="program-card" style="border-top-color:var(--purple)">
+        <div class="icon-chip" style="background:var(--purple)">He</div>
+        <h3>Healthcare</h3>
+        <p>Basic medical supplies, health screenings and referrals to clinics for children and parents alike.</p>
+      </div>
+      <div class="program-card" style="border-top-color:var(--green)">
+        <div class="icon-chip" style="background:var(--green)">Hy</div>
+        <h3>Hygiene</h3>
+        <p>Soap, sanitary products and hygiene essentials that protect dignity as much as health.</p>
+      </div>
+      <div class="program-card" style="border-top-color:var(--pink)">
+        <div class="icon-chip" style="background:var(--pink)">Cl</div>
+        <h3>Clothing</h3>
+        <p>Weather-appropriate clothing for children and parents, sorted and matched to each household.</p>
+      </div>
+      <div class="program-card" style="border-top-color:var(--ink);background:var(--ink);color:var(--cream-text);">
+        <div class="icon-chip" style="background:var(--cream-text);color:var(--ink)">+</div>
+        <h3>Want to fund one program?</h3>
+        <p style="color:rgba(243,241,234,.72)">Partners can co-fund a single program area and receive reporting specific to it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="acronym-band">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">How a package gets built</span>
+      <h2>From conversation to doorstep.</h2>
+    </div>
+    <div class="timeline reveal" style="max-width:760px;">
+      <div class="timeline-row">
+        <div class="yr" style="color:var(--blue)">01</div>
+        <div><h4>Listen</h4><p>Our field team meets each family to understand what they need most this month.</p></div>
+      </div>
+      <div class="timeline-row">
+        <div class="yr" style="color:var(--orange)">02</div>
+        <div><h4>Source</h4><p>Items are sourced locally where possible, supporting nearby suppliers and vendors.</p></div>
+      </div>
+      <div class="timeline-row">
+        <div class="yr" style="color:var(--purple)">03</div>
+        <div><h4>Pack</h4><p>Volunteers assemble each care package by hand, checked against that family's specific list.</p></div>
+      </div>
+      <div class="timeline-row">
+        <div class="yr" style="color:var(--pink)">04</div>
+        <div><h4>Deliver</h4><p>Packages are delivered directly to the household, with a follow-up visit within the month.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap">
+    <div class="story-card reveal">
+      <blockquote>“The school kit meant my daughter went back to class the same week. The food meant the rest of us didn't have to choose between her books and our dinner.”</blockquote>
+      <cite>— Parent, EVEN partner community, Ghana</cite>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-col-wide">
+        <div class="footer-brand">
+          <span class="logo-badge footer-badge"><img src="assets/mark.png" alt="EVEN icon"></span>
+          <span>EVEN</span>
+        </div>
+        <p>EVEN is a non-profit organization uplifting deprived communities across Ghana through care packages built on Empowerment, Validation, Equality and Non-discrimination.</p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://instagram.com/evennpo" target="_blank" rel="noopener" aria-label="Instagram" data-icon="instagram"></a>
+          <a href="https://facebook.com/evennpo" target="_blank" rel="noopener" aria-label="Facebook" data-icon="facebook"></a>
+          <a href="https://x.com/evennpo" target="_blank" rel="noopener" aria-label="X" data-icon="x"></a>
+          <a href="https://tiktok.com/@evennpo" target="_blank" rel="noopener" aria-label="TikTok" data-icon="tiktok"></a>
+          <a href="https://youtube.com/@evennpo" target="_blank" rel="noopener" aria-label="YouTube" data-icon="youtube"></a>
+          <a href="https://linkedin.com/company/evennpo" target="_blank" rel="noopener" aria-label="LinkedIn" data-icon="linkedin"></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Organization</h5>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="get-involved.html">Donate</a></li>
+          <li><a href="get-involved.html">Volunteer</a></li>
+          <li><a href="contact.html">Partner with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Stay looped in</h5>
+        <p style="font-size:13.5px;color:rgba(243,241,234,.6);margin:0 0 4px;">One update a month. No noise.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="you@email.com" required>
+          <button type="submit">Join →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="js-year"></span> EVEN NPO. All rights reserved.</span>
+      <span>even.npo · Evennpo@gmail.com · +233 (0) 256 555 851</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span class="dot"></span><span id="toastMsg">Thanks!</span></div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

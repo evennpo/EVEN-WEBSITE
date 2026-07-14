@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Involved — EVEN NPO</title>
+<meta name="description" content="Donate, volunteer or partner with EVEN to help deliver care packages to deprived communities across Ghana.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="index.html" class="brand">
+      <span class="logo-badge nav-badge"><img src="assets/mark.png" alt="EVEN icon"></span>
+      <span>EVEN</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="impact.html">Impact</a></li>
+      <li><a href="get-involved.html" class="current">Get involved</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a href="#donate" class="nav-cta">Donate</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Get involved</span></div>
+    <span class="eyebrow mono">Get involved</span>
+    <h1>Three ways to <em>even</em> the odds.</h1>
+    <p class="lede">However you show up, it moves a care package closer to a family that needs it — nothing sits in a general fund.</p>
+  </div>
+</section>
+
+<section class="involved">
+  <div class="wrap">
+    <div class="cards3 reveal">
+      <div class="card">
+        <div class="icon-chip" style="background:var(--orange)">$</div>
+        <h3>Give</h3>
+        <p>Recurring gifts fund the food, clothing, hygiene, school and healthcare items packed into every box.</p>
+        <a href="#donate" class="link">Donate now <span class="arrow">→</span></a>
+      </div>
+      <div class="card">
+        <div class="icon-chip" style="background:var(--purple)">V</div>
+        <h3>Volunteer</h3>
+        <p>Help pack, sort and deliver care packages, or lend professional skills — logistics, healthcare, teaching — to a partner community.</p>
+        <a href="#volunteer" class="link">Apply to volunteer <span class="arrow">→</span></a>
+      </div>
+      <div class="card">
+        <div class="icon-chip" style="background:var(--green)">P</div>
+        <h3>Partner</h3>
+        <p>Companies and foundations co-fund a program area and receive regular, program-level reporting.</p>
+        <a href="contact.html" class="link">Start a partnership <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="donate-block reveal" id="donate">
+      <div>
+        <h3>Pick an amount, pick a program.</h3>
+        <p>Every gift is routed to a specific program — food, clothing, hygiene, school supplies or healthcare — nothing sits in a holding account.</p>
+        <div class="donate-cta-row">
+          <button class="btn btn-primary" id="giveBtn" style="border:none;">Give <span id="giveAmountLabel">$50</span> monthly →</button>
+        </div>
+        <p style="font-size:12.5px;color:var(--ink-soft);margin-top:14px;">Connect a payment processor (e.g. Stripe, Paystack) to take this live.</p>
+      </div>
+      <div class="amounts" id="amountGroup">
+        <button class="amt" data-amt="15">$15</button>
+        <button class="amt active" data-amt="50">$50</button>
+        <button class="amt" data-amt="100">$100</button>
+        <button class="amt" data-amt="250">$250</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="volunteer">
+  <div class="wrap">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="mono" style="color:var(--purple)">Volunteer</span>
+        <h2 style="font-size:clamp(28px,3.2vw,40px);margin-top:14px;line-height:1.15;">Pack a box. Deliver a box. Change how a month goes for a family.</h2>
+        <p style="margin-top:20px;font-size:16px;line-height:1.75;color:var(--ink-soft);">We run regular packing days across our partner communities, and welcome skilled volunteers in logistics, healthcare, teaching and data. Tell us what you can offer and we'll match you to a program.</p>
+      </div>
+      <div class="contact-form reveal">
+        <form id="volunteerForm">
+          <div class="form-row">
+            <label for="vName">Full name</label>
+            <input type="text" id="vName" required>
+          </div>
+          <div class="form-row">
+            <label for="vEmail">Email</label>
+            <input type="email" id="vEmail" required>
+          </div>
+          <div class="form-row">
+            <label for="vArea">Where you'd like to help</label>
+            <select id="vArea">
+              <option>Packing & delivery days</option>
+              <option>Education</option>
+              <option>Nutrition</option>
+              <option>Healthcare</option>
+              <option>Hygiene</option>
+              <option>Clothing</option>
+              <option>Skilled / professional support</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="vNote">A little about you</label>
+            <textarea id="vNote" placeholder="Skills, availability, community you'd like to support..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark">Send my application →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="acronym-band">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="mono">Businesses & foundations</span>
+      <h2>Co-fund a program, not a mission statement.</h2>
+      <p style="margin-left:auto;margin-right:auto;">Partners choose a program area — education, nutrition, healthcare, hygiene or clothing — and receive reporting specific to it.</p>
+    </div>
+    <div class="reveal" style="text-align:center;">
+      <a href="contact.html" class="btn btn-primary">Talk to our partnerships team →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-col-wide">
+        <div class="footer-brand">
+          <span class="logo-badge footer-badge"><img src="assets/mark.png" alt="EVEN icon"></span>
+          <span>EVEN</span>
+        </div>
+        <p>EVEN is a non-profit organization uplifting deprived communities across Ghana through care packages built on Empowerment, Validation, Equality and Non-discrimination.</p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://instagram.com/evennpo" target="_blank" rel="noopener" aria-label="Instagram" data-icon="instagram"></a>
+          <a href="https://facebook.com/evennpo" target="_blank" rel="noopener" aria-label="Facebook" data-icon="facebook"></a>
+          <a href="https://x.com/evennpo" target="_blank" rel="noopener" aria-label="X" data-icon="x"></a>
+          <a href="https://tiktok.com/@evennpo" target="_blank" rel="noopener" aria-label="TikTok" data-icon="tiktok"></a>
+          <a href="https://youtube.com/@evennpo" target="_blank" rel="noopener" aria-label="YouTube" data-icon="youtube"></a>
+          <a href="https://linkedin.com/company/evennpo" target="_blank" rel="noopener" aria-label="LinkedIn" data-icon="linkedin"></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Organization</h5>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="get-involved.html">Donate</a></li>
+          <li><a href="get-involved.html">Volunteer</a></li>
+          <li><a href="contact.html">Partner with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Stay looped in</h5>
+        <p style="font-size:13.5px;color:rgba(243,241,234,.6);margin:0 0 4px;">One update a month. No noise.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="you@email.com" required>
+          <button type="submit">Join →</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="js-year"></span> EVEN NPO. All rights reserved.</span>
+      <span>even.npo · Evennpo@gmail.com · +233 (0) 256 555 851</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span class="dot"></span><span id="toastMsg">Thanks!</span></div>
+
+<script src="assets/main.js"></script>
+<script>
+  document.getElementById('volunteerForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    showToast("Application received — we'll be in touch within a week.");
+    e.target.reset();
+  });
+</script>
+</body>
+</html>
